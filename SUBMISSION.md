@@ -6,7 +6,8 @@ Please submit the following:
 
 ### 1. GitHub Repository
 
-Provide a link to the repository containing your solution.
+Provide a link to the repository containing your solution:
+[https://github.com/JasonSalon/frontend-developer-assessment](https://github.com/JasonSalon/frontend-developer-assessment)
 
 ### 2. README
 
