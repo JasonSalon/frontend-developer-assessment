@@ -1,0 +1,89 @@
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.statCard {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  border: 1px solid var(--border-color);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  user-select: none;
+  text-align: left;
+  width: 100%;
+}
+
+.statCard:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary);
+}
+
+.activeCard {
+  border-color: var(--primary) !important;
+  box-shadow: var(--shadow-md), 0 0 0 3px var(--primary-light) !important;
+  background-color: var(--bg-primary);
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-sm);
+}
+
+.statInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.statLabel {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.statValue {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+/* Color variations for iconWrapper based on card category */
+.total {
+  background-color: var(--primary-light);
+  color: var(--primary);
+}
+
+.planning {
+  background-color: var(--status-planning-bg);
+  color: var(--status-planning-text);
+}
+
+.inProgress {
+  background-color: var(--status-progress-bg);
+  color: var(--status-progress-text);
+}
+
+.onHold {
+  background-color: var(--status-hold-bg);
+  color: var(--status-hold-text);
+}
+
+.completed {
+  background-color: var(--status-completed-bg);
+  color: var(--status-completed-text);
+}
